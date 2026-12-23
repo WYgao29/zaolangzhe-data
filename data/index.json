@@ -1,7 +1,16 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-22T06:30:24.811Z",
+  "generatedAt": "2026-12-23T06:33:32.980Z",
   "days": [
+    {
+      "day": "2026-12-23",
+      "path": "data/days/2026-12-23.json",
+      "counts": {
+        "x": 29,
+        "podcasts": 1,
+        "blogs": 0
+      }
+    },
     {
       "day": "2026-12-22",
       "path": "data/days/2026-12-22.json",
